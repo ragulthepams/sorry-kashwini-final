@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"/>
+<title>For my Gundu 🥺</title>
+<link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Lora:ital,wght@0,400;0,600;1,400&family=Sacramento&display=swap" rel="stylesheet">
+<style>
+/* ══ ROMANTIC DESIGN SYSTEM ══ */
+:root {
+  --bg: #050108;
+  --accent: #fbcfe8; /* soft rose pink */
+  --highlight: #ec4899; /* vibrant pink */
+  --text: #fdf2f8;
+  --faded: #1e0a24;
+  --glass: rgba(253, 242, 248, 0.04);
+  --border: rgba(251, 207, 232, 0.15);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: 'Lora', serif;
+  background-color: var(--bg);
+  color: var(--text);
+  overflow-x: hidden;
+  min-height: 100vh;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* ══ FLOATING HEARTS & SORRY ══ */
+#sorry-cloud {
+  position: fixed; inset: 0; z-index: 0; pointer-events: none;
+  overflow: hidden; opacity: 0.2;
+}
+.sorry-float {
+  position: absolute; font-family: 'Sacramento', cursive;
+  color: var(--accent); white-space: nowrap;
+  animation: floatAround linear infinite;
+}
+@keyframes floatAround {
+  from { transform: translateY(110vh) rotate(0deg); }
+  to { transform: translateY(-10vh) rotate(360deg); }
+}
+
+/* ══ SOFT PINK GLOW ══ */
+#glow {
+  position: fixed; inset: 0; z-index: 0; pointer-events: none;
+  background: radial-gradient(circle at 50% 10%, rgba(236, 72, 153, 0.15) 0%, transparent 60%),
+              radial-gradient(circle at 20% 80%, rgba(236, 72, 153, 0.08) 0%, transparent 50%),
+              radial-gradient(circle at 80% 90%, rgba(236, 72, 153, 0.08) 0%, transparent 50%);
+}
+
+/* ══ MAIN LAYOUT ══ */
+main { position: relative; z-index: 2; max-width: 600px; margin: 0 auto; padding: 80px 24px; }
+
+/* ══ HERO ══ */
+header { text-align: center; margin-bottom: 70px; }
+.hero-sorry-count {
+  font-family: 'Lora', serif; font-size: 11px; letter-spacing: 5px;
+  text-transform: uppercase; color: var(--accent); opacity: 0.7; margin-bottom: 25px;
+}
+.greeting {
+  font-family: 'Sacramento', cursive; font-size: 42px; color: var(--highlight);
+  margin-bottom: 15px; text-shadow: 0 0 20px rgba(236, 72, 153, 0.3);
+}
+h1 {
+  font-family: 'Pinyon Script', cursive; font-size: clamp(60px, 15vw, 100px);
+  font-weight: 400; line-height: 1; margin-bottom: 20px;
+  color: #fff; text-shadow: 0 0 30px rgba(255,255,255,0.2);
+}
+
+/* ══ THE LETTER ══ */
+.card {
+  background: var(--glass); border: 1px solid var(--border);
+  border-radius: 40px; padding: 50px 35px; backdrop-filter: blur(30px);
+  box-shadow: 0 25px 80px rgba(0,0,0,0.6), inset 0 1px 1px rgba(255,255,255,0.05);
+}
+
+.letter-top {
+  font-family: 'Sacramento', cursive; font-size: 36px; color: var(--accent);
+  margin-bottom: 30px; display: block;
+}
+.letter-content {
+  font-family: 'Lora', serif; font-size: 18px; line-height: 1.9;
+  color: rgba(253, 242, 248, 0.9); font-style: italic;
+}
+.letter-content p { margin-bottom: 26px; }
+.letter-sig {
+  text-align: right; margin-top: 50px; font-family: 'Sacramento', cursive;
+  font-size: 40px; color: var(--highlight); text-shadow: 0 0 15px rgba(236, 72, 153, 0.4);
+}
+
+/* ══ SORRY STRIPS ══ */
+.marquee {
+  position: fixed; width: 100%; overflow: hidden; white-space: nowrap;
+  font-family: 'Lora', serif; font-size: 11px; font-style: italic;
+  letter-spacing: 4px; padding: 10px 0; opacity: 0.35; pointer-events: none;
+  z-index: 10;
+}
+.marquee-top { top: 0; background: linear-gradient(90deg, transparent, #2d0a31, transparent); }
+.marquee-bottom { bottom: 0; background: linear-gradient(90deg, transparent, #2d0a31, transparent); }
+.track { display: flex; animation: slide 35s linear infinite; }
+@keyframes slide { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+/* ══ FORGIVE BUTTON ══ */
+.forgive-container { position: relative; width: 100%; margin-top: 70px; text-align: center; }
+.forgive-button {
+  display: inline-block; padding: 18px 50px;
+  background: linear-gradient(135deg, #ec4899, #be185d); color: #fff; border: none;
+  border-radius: 100px; font-family: 'Lora', serif;
+  font-weight: 600; letter-spacing: 2px; cursor: pointer;
+  transition: all 0.4s ease;
+  box-shadow: 0 10px 30px rgba(236, 72, 153, 0.3);
+}
+.forgive-button:hover { transform: translateY(-5px) scale(1.05); box-shadow: 0 15px 45px rgba(236, 72, 153, 0.5); }
+
+/* ══ FOOTER ══ */
+footer { text-align: center; margin-top: 100px; padding-bottom: 50px; opacity: 0.4; font-size: 11px; letter-spacing: 2px; color: var(--accent); }
+
+</style>
+</head>
+<body>
+
+<div id="glow"></div>
+<div id="sorry-cloud"></div>
+
+<div class="marquee marquee-top">
+  <div class="track">
+    <span>I am sorry 🌸 Please forgive me 🌸 I am sorry 🌸 Please forgive me 🌸 I am sorry 🌸 Please forgive me 🌸 </span>
+    <span>I am sorry 🌸 Please forgive me 🌸 I am sorry 🌸 Please forgive me 🌸 I am sorry 🌸 Please forgive me 🌸 </span>
+  </div>
+</div>
+
+<main>
+  <header>
+    <div class="hero-sorry-count">Enoda kashwini-ku</div>
+    <div class="greeting">Good Morning Gundu ❤️</div>
+    <h1>Forgive Me</h1>
+    <p style="opacity:0.6; font-size: 14px; letter-spacing: 1.5px;">Every heartbeat says it's sorry.</p>
+  </header>
+
+  <div class="card">
+    <span class="letter-top">My Dear Bitchyyy...</span>
+    <div class="letter-content">
+      <p>Enoda kannu mooku bitchyyy, nee enna thititee irukaaaa, naan dhan panathuku sorry sonen la thappu nu apro yen nee matum apd solven solra...</p>
+      <p>unaku irundha mari dhana enakum irukum, naan enna kaal mariya irukaa mudiyum, kastama irunchu, analum night okandhu im doing this for you...</p>
+      <p>naan avlo keten msg edu mummy edu mummy nu nee edukavee illa, unna mari dhan even ill feel uncomfy, adhuu enna nee na oru nyayamm naan na oru nyayam ahh🥺</p>
+      <p>kitcha naale ilitcha vaayan dhanaaaa</p>
+      <p style="color:var(--highlight); font-weight: 700; font-size: 20px;">Enkittayee vandhuduu ❤️</p>
+    </div>
+    <div class="letter-sig">— Kashwini Purushan</div>
+  </div>
+
+  <div class="forgive-container">
+    <button class="forgive-button" onclick="alert('Thank you for choosing me again. I love you, Gundu. ❤️')">I Forgive You</button>
+  </div>
+
+  <footer>ALWAYS & FOREVER | K ♥ R</footer>
+</main>
+
+<div class="marquee marquee-bottom">
+  <div class="track">
+    <span>SORRY SORRY SORRY SORRY SORRY SORRY SORRY SORRY SORRY SORRY SORRY SORRY SORRY SORRY SORRY SORRY </span>
+    <span>SORRY SORRY SORRY SORRY SORRY SORRY SORRY SORRY SORRY SORRY SORRY SORRY SORRY SORRY SORRY SORRY </span>
+  </div>
+</div>
+
+<script>
+/* ── GENERATE FLOATING SORRY & HEARTS ── */
+(function(){
+  const cloud = document.getElementById('sorry-cloud');
+  const elements = ['Sorry', 'Forgive me', '❤', '🌸', 'My Gundu', 'I love you'];
+  for(let i=0; i<35; i++){
+    const s = document.createElement('div');
+    s.className = 'sorry-float';
+    s.textContent = elements[Math.floor(Math.random()*elements.length)];
+    s.style.left = Math.random()*100+'vw';
+    s.style.fontSize = (Math.random()*25+15)+'px';
+    s.style.animationDuration = (Math.random()*20+15)+'s';
+    s.style.animationDelay = (Math.random()*12)+'s';
+    s.style.opacity = Math.random()*0.5 + 0.2;
+    cloud.appendChild(s);
+  }
+})();
+</script>
+</body>
+</html>
